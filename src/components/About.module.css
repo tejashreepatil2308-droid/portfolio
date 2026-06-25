@@ -1,0 +1,18 @@
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.bio { display: flex; flex-direction: column; gap: 1.1rem; font-size: 0.97rem; color: #71717a; line-height: 1.85; }
+.highlight { color: #fafafa; font-weight: 600; }
+.table { display: flex; flex-direction: column; }
+.row {
+  display: grid; grid-template-columns: 110px 1fr;
+  align-items: baseline; padding: 0.85rem 0;
+  border-bottom: 1px solid #1f1f23; gap: 1rem;
+}
+.row:first-child { border-top: 1px solid #1f1f23; }
+.key {
+  font-family: 'Space Grotesk', sans-serif; font-size: 0.7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.1em; color: #3f3f46; flex-shrink: 0;
+}
+.value { font-size: 0.875rem; color: #a1a1aa; }
+.emailLink { color: #2563eb; transition: color 0.2s; }
+.emailLink:hover { color: #60a5fa; }
+@media (max-width: 680px) { .grid { grid-template-columns: 1fr; gap: 2.5rem; } }
